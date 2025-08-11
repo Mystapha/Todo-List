@@ -1,0 +1,22 @@
+Project
+ APP 
+ -Title 
+ -Form
+ -ListItems
+   -Item 1
+   -Item 2
+   -Item 3
+
+
+Project Functionality 
+ - Adding a task when click too ADD button
+   -check if there is a no value alert  message You must add a value 
+   -check if there is value then create list item and add that  list item to ul
+  
+  -clear input after adding a new task 
+  -onClick to circle let task to be checked /unchecked
+  -onClick to x icon remove a task 
+
+-Save tasks in the local storage
+
+
